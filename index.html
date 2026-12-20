@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#11152b">
+  <title>9K Club — Demo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><div class="brand"><span class="logo">9K</span><div><b>9K Club</b><small>Play • Learn • Enjoy</small></div></div>
+    <button id="langBtn" class="ghost">हिंदी</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow" data-en="FREE GAME DEMO" data-hi="मुफ़्त गेम डेमो">FREE GAME DEMO</p>
+      <h1 data-en="Color & Number" data-hi="रंग और नंबर">Color & Number</h1>
+      <p class="muted" data-en="A just-for-fun simulator. No real money." data-hi="सिर्फ मनोरंजन के लिए। कोई असली पैसा नहीं।">A just-for-fun simulator. No real money.</p></div>
+      <div class="coin"><span>◎</span><div><small data-en="Demo coins" data-hi="डेमो कॉइन्स">Demo coins</small><b id="coins">1,000</b></div></div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><small data-en="MAKE A FREE PICK" data-hi="मुफ़्त विकल्प चुनें">MAKE A FREE PICK</small><h2 data-en="Choose a color" data-hi="रंग चुनें">Choose a color</h2></div><span class="round" id="round">Round #1</span></div>
+      <div class="choices">
+        <button class="pick red" data-choice="Red" data-en="RED" data-hi="लाल">RED</button>
+        <button class="pick green" data-choice="Green" data-en="GREEN" data-hi="हरा">GREEN</button>
+        <button class="pick violet" data-choice="Violet" data-en="VIOLET" data-hi="बैंगनी">VIOLET</button>
+      </div>
+      <h3 data-en="Or choose a number" data-hi="या नंबर चुनें">Or choose a number</h3>
+      <div class="numbers" id="numbers"></div>
+      <p id="notice" class="notice" aria-live="polite" data-en="Choose any color or number to run a free demo round." data-hi="मुफ़्त डेमो राउंड के लिए कोई रंग या नंबर चुनें।">Choose any color or number to run a free demo round.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><small data-en="RECENT ACTIVITY" data-hi="हाल की गतिविधि">RECENT ACTIVITY</small><h2 data-en="Round history" data-hi="राउंड हिस्ट्री">Round history</h2></div></div>
+      <div id="history" class="history"><p class="muted">No rounds yet.</p></div>
+    </section>
+    <section class="disclaimer" data-en="Demo only • No deposits • No withdrawals • No cash prizes • No real-money betting" data-hi="केवल डेमो • जमा/निकासी नहीं • नकद पुरस्कार नहीं • असली पैसे की बाज़ी नहीं">Demo only • No deposits • No withdrawals • No cash prizes • No real-money betting</section>
+  </main>
+  <footer>© 9K Club Demo</footer>
+  <script src="/app.js"></script>
+</body></html>

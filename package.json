@@ -1,0 +1,8 @@
+{
+  "name": "9k-club-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual demo-only color and number game starter",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
